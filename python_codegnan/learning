@@ -1,0 +1,81 @@
+#print("Hello world!")
+#creating variables
+name="nagasudha"
+age=21
+#printing variable values
+print(name)
+print(age)
+#printing my name
+print("Nagasudha")
+#Create three variables: name, age and city
+name="sudha"
+age=20
+city="palnadu"
+print(name)
+print(age)
+print(city)
+#Create two integer variables and print their sum
+a=10
+b=20
+sum=a+b
+print(sum)
+#Take your name as input and display a welcome message
+name="sudha"
+print("welcome",name)
+#Create variables with different data types and print their types
+a=10
+b=10.5
+c="python"
+d=True
+print(type(a))
+print(type(b))
+print(type(c))
+print(type(d))
+#int:used to store whole numbers it doesnot contain decimal points ,it can be positive,negative,or zero,immutable
+a=10
+b=-20
+c=0
+print(a)
+print(type(a))
+print(b)
+print(c)
+#float:used to store decimal numbers,it store positive and negative decimal values,it is immutable
+a=10.5
+b=-10.25
+print(a)
+print(type(a))
+#complex:used to represent complex numbers,it contain real and imaginary part,in python j is imaginary part
+a=2+3j
+print(type(a))
+print(a.real)
+print(a.imag)
+#bool:used to represent logical values means bool,it contains only two values :true and false
+a=True
+b=false
+print(type(a))
+print(type(b))
+#Nonetype:represents the absence of value 
+a=None
+print(a)
+print(type(a))
+#list:a list a ordered and utable collection that allows duplicate values and different data types,Lists are written using square brackets [].
+a=[]
+b=list()#python bulitin function
+c=[1, 2, 3, 4, 5]
+d=list(1,2,3,4,5)#list() accepts one iterable, not multiple separate values.
+e=list((1,2,3,4,5))#converting tuple to list
+f=list('sudha')#list() converts the string into individual characters.
+g=list(range(1, 6))#converting range to Lists
+h=list({1,2,3,4})#converting set to list
+i=list({1:'a', 2:'b', 3:'c'})
+print(a, type(a))
+print(b)
+print(c)
+print(e)
+print(f)
+print(g)
+print(h)
+print(i)
+#tuple: a tuple is a orderedand immutable collection that allows duplicate values and different data types
+#encapsulation
+class student:

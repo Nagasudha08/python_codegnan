@@ -2,57 +2,57 @@
 a = 45
 b = 35
 c = 20
-print(a + b + c)
+print(a + b + c)#100
 
 #keywords
-import keyword 
-print(keyword.kwlist)
-print(len(keyword.kwlist))
+import keyword #Python's built-in keyword module.
+print(keyword.kwlist)#Displays all keywords of python
+print(len(keyword.kwlist))#Counts the total number of Python keywords
 
-#Identifiers
-num1 = 10 
-n2m = 20 
-n_m = 30
-_num4 = 40
-# 3num = 30
-# n@m = 40 
-# for = 30
+#Identifiers()#Identifiers are names used to identify variables, functions, classes, etc.
+num1 = 10 #valid it start with letter
+n2m = 20 #Valid identifier,Numbers can be used after the first character.
+n_m = 30#Valid identifier Underscores are allowed
+_num4 = 40#Valid identifier. An identifier can start with an underscore.
+# 3num = 30#Invalid because an identifier cannot start with a number
+# n@m = 40 #Invalid because special characters like @ are not allowed
+# for = 30#Invalid because for is a Python keyword.
 a = 30 
 A = 20
-print(a)
-print(A)
+print(a)#30 Python is case-sensitive. a and A are two different identifiers.
+print(A)#20
 #variables 
-name = 'rakesh'
-age = 23
+name = 'rakesh'#Creates a variable named name and stores a string value.
+age = 23#Creates a variable named age and stores an integer value.
 
 #assignment 
-a = 40 
+a = 40 #Assigns the value 40 to variable a
 b = 50
 
 #multiple assignment
 a, b, c = 10, 20, 30
-print(a, b, c)
+print(a, b, c)#10 20 30
 a = b = c = 10
-print(a, b, c)
+print(a, b, c)#10 10 10
 
-#reassignment
-z = 10
-z = 20 
-z = 30
-print(z)
+#reassignment(Reassignment means changing the existing value of a variable.)
+z = 10#Initially, z stores 10.
+z = 20 #The old value is replaced with 20.
+z = 30#The old value is replaced with 30.
+print(z)#Displays the latest value.#30
 
 #deleting variable
 a = [1,2,3]
 b = a 
 del a 
-# print(a)
-print(b)
+#print(a)
+print(b)#[1,2,3]
 
 #swapping variables
 a = 10
 b = 20 
 a,b = b,a 
-print(a, b)
+print(a, b)#20 10
 
 #without third variable
 #using + and - 
